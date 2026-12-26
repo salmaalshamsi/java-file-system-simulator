@@ -1,0 +1,16 @@
+pwd
+mkdir -p projects/course
+cd projects/course
+touch notes.txt 10
+echo "hello java world" > notes.txt
+grep "java" notes.txt
+grep "missing" notes.txt
+ls
+du
+cd /
+tree
+rm projects
+rm -r projects
+ls
+cd missing
+quit

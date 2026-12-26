@@ -1,0 +1,14 @@
+👋 Welcome to the File System
+   Type help to display available commands.
+/$ /
+/$ /$ /projects/course$ /projects/course$ /projects/course$ Pattern "java" found in 📄notes.txt.
+/projects/course$ Pattern "missing" not found in 📄notes.txt.
+/projects/course$ notes.txt (16B)
+/projects/course$ Total size: 16B
+/projects/course$ /$ .
+└── projects/
+    └── course/
+        └── notes.txt (16B)
+/$ Error: Cannot remove directory 📁'projects'. It is not empty.
+/$ /$ /$ Error: Path '📁missing' not found.
+/$ 👋 Exiting...
